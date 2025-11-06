@@ -1,0 +1,30 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:layout_margin="6dp"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+
+    <!-- 🔹 Gambar Story Bulat -->
+    <com.google.android.material.imageview.ShapeableImageView
+        android:id="@+id/imgStory"
+        android:layout_width="70dp"
+        android:layout_height="70dp"
+        android:scaleType="centerCrop"
+        android:padding="3dp"
+        app:shapeAppearanceOverlay="@style/CircleImage"
+        app:strokeColor="#FF4081"
+        app:strokeWidth="3dp"
+        android:src="@drawable/story1" />
+
+    <!-- 🔹 Nama Pengguna -->
+    <TextView
+        android:id="@+id/tvStoryUser"
+        android:text="user"
+        android:textSize="12sp"
+        android:textColor="#333333"
+        android:layout_marginTop="4dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+</LinearLayout>
